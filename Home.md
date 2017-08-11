@@ -1,0 +1,2 @@
+Welcome to the prueba wiki!
+Este es el primer proyecto en github de paulo cesar coronado, bueno no collooquen mi nombre, de ahora en adelante todos los documentos de mi proyecto deben quedar en la wiki github, y denle en salvar, ya después harán páginas bien bonitas, etc etc etc 
